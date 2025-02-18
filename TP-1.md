@@ -1,5 +1,5 @@
 
-Noms des auteurs :  Hippolyte, Georgios
+Noms des auteurs :  AMORY Hippolyte, DOUSSIS Georgios
 Date de réalisation : ....................................
 
 
