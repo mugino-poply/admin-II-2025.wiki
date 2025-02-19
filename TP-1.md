@@ -8,22 +8,24 @@ Date de réalisation : ....................................
 ### 1.1. Hello World 
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande?
+
+J'ai eu un message me signifiant que tout fonctionnait correctement.
  
 
 ### 1.2.  Observer un container
 
 
 Retrouvez les informations suivantes sur le container lancé précédemment : 
-1. Quel est son identifiant ? 
-2. Quel est son nom ? 
-3. Quel est son état ? 
-4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?  
-5. Quelle commande le container a-t-il exécuté? 
-6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
+1. Quel est son identifiant ? d957e20dc065
+2. Quel est son nom ? reverent_burnell
+3. Quel est son état ? Exited (0) 2 minutes ago
+4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait? Nom de l'image: hello-world, provient du Docker Hub, et plus précisément de la librairie hello-world
+5. Quelle commande le container a-t-il exécuté? "/hello"
+6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? Oui
 
 ### 1.3. Les images 
 
-1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? 
+1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
 2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
 3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
 
