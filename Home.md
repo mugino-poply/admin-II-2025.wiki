@@ -6,5 +6,5 @@ Tout sera documenté, aussi explicitement que possible et sera accompagnée de l
 ## Membres du groupe 1TM1-10
 | Profils                                                                      | Informations     |
 | ---------------------------------------------------------------------------- | ---------------- |
-| <center><img src="https://avatars.githubusercontent.com/u/119336610?v=4" width="35"></center> | Amory Hippolyte  |
+| <img src="https://avatars.githubusercontent.com/u/119336610?v=4" width="35"> | Amory Hippolyte  |
 | <img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="35">  | Doussis Giorgios |
