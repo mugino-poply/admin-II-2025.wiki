@@ -4,7 +4,7 @@ Ce wiki a pour but de créer un suivi de nos TP ainsi qu'une section sur la conf
 Tout sera documenté, aussi explicitement que possible et sera accompagnée de liens qui seront autres que nos sources (docs, etc...)
 
 ## Membres du groupe 1TM1-10
-| -- | -- |
-| **Profil** | **Informations** |
-| ![](https://avatars.githubusercontent.com/u/119336610?v=4) | Amory Hippolyte |
-| ![](https://avatars.githubusercontent.com/u/40198990?v=4) | Doussis Giorgios |
+|   Membres du projet     |                                Informations                                 |
+| ----------------------  | --------------------------------------------------------------------------- |
+|    Amory Hippolyte      | <img src="https://avatars.githubusercontent.com/u/119336610?v=4" width="35"> |
+|    Giorgios Doussis     | <img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="35"> |
