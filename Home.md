@@ -10,5 +10,4 @@ Tout sera documenté, aussi explicitement que possible et sera accompagnée de l
 | <img src="https://avatars.githubusercontent.com/u/40198990?v=4" width="35">  | Doussis Giorgios |
 
 ## Notes
---
 A compléter
