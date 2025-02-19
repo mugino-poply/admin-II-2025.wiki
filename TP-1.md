@@ -26,24 +26,26 @@ Retrouvez les informations suivantes sur le container lancé précédemment :
 ### 1.3. Les images 
 
 1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
-2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
-3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
+2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  Il y a un champ action en plus dans l'interface graphique.
+3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! docker rmi <IMAGE_ID>
 
 ## 2. Utiliser un container
 
 ### 2.1. Interagir avec un container
 
-1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus? 
-2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? 
-3. Dans le container, quels sont les processus présents?  Et leurs PIDs? 
-4. Avec quel utilisateur êtes-vous loggé? 
-5. Votre container a-t'il accès à Internet?  Qui est son résolveur? 
+1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus?
+i garde stdin ouverte pour qu'on puisse interagir avec le conteneur
+t alloue un terminal virtuel
+2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? "bash"
+3. Dans le container, quels sont les processus présents?  Et leurs PIDs? bash pid: 697
+4. Avec quel utilisateur êtes-vous loggé? root
+5. Votre container a-t'il accès à Internet?  Qui est son résolveur? Oui, résolveur: 192.168.65.7
 
 ### 2.2. Inspecter un container
 
 
-1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 
-2.  Votre container a-t'il des **ports** ouverts?  
+1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 172.17.0.2
+2.  Votre container a-t'il des **ports** ouverts?  Non
 
 
 ### 2.3. Faire tourner un service dans un container
@@ -51,6 +53,8 @@ Retrouvez les informations suivantes sur le container lancé précédemment :
 
 
 - Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
+Le port 80 est ouvert
+<img width="286" alt="Capture d’écran 2025-02-19 à 12 06 11" src="https://github.com/user-attachments/assets/bc855fab-5fe0-4b7d-b422-4f47cee31905" />
 
 
 ## 3. Construire des images
