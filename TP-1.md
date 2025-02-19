@@ -61,6 +61,9 @@ Le port 80 est ouvert
 
 ### 3.1. Figer un container 
 
+<img width="1290" alt="Capture d’écran 2025-02-19 à 12 23 03" src="https://github.com/user-attachments/assets/9e017734-139b-457f-8004-22fd8d455f70" />
+<img width="1301" alt="Capture d’écran 2025-02-19 à 12 23 22" src="https://github.com/user-attachments/assets/b42a2972-4a20-41b3-801b-7fbdaef40d26" />
+
 
 ### 3.2. Créer une image sur base d'un Dockerfile
 
