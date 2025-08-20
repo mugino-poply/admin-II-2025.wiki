@@ -53,7 +53,7 @@ t alloue un terminal virtuel
 
 
 - Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
-Le port 80 est ouvert
+Le port 80 est ouvert, et a un port et une IP correspondants sur la machine hôte.
 <img width="286" alt="Capture d’écran 2025-02-19 à 12 06 11" src="https://github.com/user-attachments/assets/bc855fab-5fe0-4b7d-b422-4f47cee31905" />
 
 
